@@ -1,0 +1,28 @@
+:root{color-scheme:light dark;--fondo:light-dark(#eef2f8,#0c1422);--alto:light-dark(#fff,#142036);--tinta:light-dark(#101b2c,#e4ebf6);--suave:light-dark(#4a5a72,#a3b2c9);--linea:light-dark(#cfd8e6,#26364f);--acento:light-dark(#1f4e8c,#8db8f5);--boton:#1f4e8c;--botontexto:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.ancho{width:min(1040px,100% - 40px);margin-inline:auto}
+h1,h2,.marca{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.6vw,76px)}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:18px 0 0;max-width:56ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acento);outline-offset:4px;border-radius:4px}
+.marca{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:700;padding-block:22px;text-decoration:none}
+.portada{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,80px);align-items:center;padding-block:24px 72px}
+.entrada{font-size:21px}
+.descarga{display:inline-block;margin-top:28px;padding:16px 28px;border-radius:14px;background:var(--boton);color:var(--botontexto);font-size:20px;font-weight:700;text-decoration:none}
+.descarga:hover{filter:brightness(1.12)}
+.dato{font-size:16px;color:var(--suave);margin-top:12px}
+.telefono{display:block;width:min(300px,100%);height:auto;margin-inline:auto;border-radius:30px;border:8px solid #101b2c}
+section{padding-block:clamp(48px,6vw,80px);border-top:1px solid var(--linea)}
+.dos{display:grid;grid-template-columns:1fr 1.4fr;gap:24px clamp(32px,6vw,80px);align-items:start}
+ul,ol{margin:0;padding-left:1.2em;display:grid;gap:16px}
+.alto{background:var(--alto)}
+footer{border-top:1px solid var(--linea);padding-block:26px}
+footer .ancho{display:flex;flex-wrap:wrap;gap:8px 26px}
+footer span{margin-right:auto}
+.hoja{background:#fbf4e4;color:#1d1a14;border-radius:18px;padding:28px 30px}
+.hoja p{margin:0;font-size:clamp(23px,3vw,30px);line-height:1.35;min-height:4.1em}
+.hoja button{margin-top:18px;padding:12px 22px;border:0;border-radius:12px;background:#13294b;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+@media(max-width:720px){.portada,.dos{grid-template-columns:minmax(0,1fr)}.portada{padding-top:0}.descarga{display:block;text-align:center}}
