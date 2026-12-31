@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuaderno · Las buenas frases, siempre a mano</title>
+<meta name="description" content="Guarda piropos, frases y respuestas, escritos, con voz o desde un video. App gratuita para Android.">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cuaderno">
+<meta property="og:description" content="Guarda piropos, frases y respuestas, escritos, con voz o desde un video.">
+<meta property="og:url" content="https://jansendev.github.io/cuaderno-web/">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="ancho">
+<a class="marca" href="./"><img src="icono.svg" alt="" width="40" height="40">Cuaderno</a>
+<div class="portada"><div><h1>Las buenas frases, siempre a mano</h1><p class="entrada">Cuaderno guarda tus piropos, frases y respuestas favoritas: escritas, con tu voz, en video o desde un enlace. Ponles nota y encuéntralas en segundos.</p><a class="descarga" href="https://github.com/JansenDev/cuaderno-web/releases/latest/download/Cuaderno.apk">Descargar para Android</a><p class="dato">Gratis. Para Android 8 o posterior, 64 bits. Pesa 107 MB porque trae dentro el motor que pasa la voz a texto.</p></div><img class="telefono" src="app.png" width="540" height="1200" alt="Lista de notas de Cuaderno con su puntaje, etiquetas y buscador"></div>
+</header>
+<main>
+<section class="alto"><div class="ancho dos"><h2>¿Hoy cuál toca?</h2><div class="hoja"><p id="frase" aria-live="polite">Si la sonrisa pagara impuestos, tú sola sostienes al país.</p><button type="button" id="otra">Dame otra</button></div></div></section>
+<section><div class="ancho dos"><h2>Qué hace</h2><ul>
+<li><b>Escucha por ti.</b> Pasa a texto lo que se dice en audios y videos, y lee el texto de fotos y capturas, dentro del teléfono.</li>
+<li><b>Pega un enlace</b> de Instagram, TikTok o X y guarda el video o las fotos con su texto.</li>
+<li><b>Saca la conversación</b> de un video o captura donde se ve un chat. La corriges y la abres en <a href="https://jansendev.github.io/funny-chat-web/">Funny Chat</a>.</li>
+<li><b>Ordena.</b> Puntaje del 1 al 10, tipos, etiquetas, favoritos y un buscador que también mira lo que se dice en los videos.</li>
+<li><b>Lee y practica</b> una por una, deslizando, con nueve temas de color.</li></ul></div></section>
+<section><div class="ancho dos"><h2>Tus notas son tuyas</h2><ul>
+<li>Todo se guarda en el teléfono, sin cuenta. Puedes cerrar la app con huella o PIN y hacer una copia en un archivo.</li>
+<li>Usa internet para bajar los enlaces que pegas. Si agregas tu propia clave de Claude, también envía el texto que le pidas crear o mejorar.</li>
+<li>La lectura de voz y de chats puede equivocarse en alguna palabra, y no reconoce emojis. Siempre puedes corregirla.</li></ul></div></section>
+<section class="alto"><div class="ancho dos"><div><h2>Instálala</h2><p>No está en Google Play, así que tu teléfono pedirá confirmar la instalación.</p><a class="descarga" href="https://github.com/JansenDev/cuaderno-web/releases/latest/download/Cuaderno.apk">Descargar para Android</a></div><ol><li><b>Abre el archivo descargado</b> y permite instalar apps desde tu navegador.</li><li><b>Toca +</b> para escribir, grabar o pegar un enlace.</li><li><b>Ponle nota</b> y listo: ya está en tu cuaderno.</li></ol></div></section>
+</main>
+<footer><div class="ancho"><span>Cuaderno, de JansenDev</span><a href="https://github.com/JansenDev/cuaderno-web/releases">Todas las versiones</a><a href="https://jansendev.github.io/apps/">Más programas</a></div></footer>
+<script>const f=["Si la sonrisa pagara impuestos, tú sola sostienes al país.","No busco la hora: busco una excusa para hablarte.","Contigo hasta la fila del banco se me hace corta.","Te debo una disculpa: tardé demasiado en saludarte.","Llegaste como llega la lluvia a quien ya había guardado la sed."];let i=0;document.getElementById("otra").onclick=()=>{i=(i+1)%f.length;document.getElementById("frase").textContent=f[i]}</script>
+</body>
+</html>
